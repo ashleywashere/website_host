@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Plictisit?</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        font-family: Arial, sans-serif;
+        background: radial-gradient(circle at center, #1c1c1c, #0a0a0a);
+        color: #fff;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        overflow: hidden;
+      }
+
+      /* Floating background dots */
+      .dot {
+        position: absolute;
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.06);
+        animation: float 8s infinite ease-in-out;
+      }
+      .dot:nth-child(1) {
+        width: 20px;
+        height: 20px;
+        top: 15%;
+        left: 10%;
+        animation-duration: 7s;
+      }
+      .dot:nth-child(2) {
+        width: 15px;
+        height: 15px;
+        top: 30%;
+        left: 80%;
+        animation-duration: 9s;
+      }
+      .dot:nth-child(3) {
+        width: 25px;
+        height: 25px;
+        top: 60%;
+        left: 20%;
+        animation-duration: 10s;
+      }
+      .dot:nth-child(4) {
+        width: 18px;
+        height: 18px;
+        top: 75%;
+        left: 70%;
+        animation-duration: 6s;
+      }
+      .dot:nth-child(5) {
+        width: 12px;
+        height: 12px;
+        top: 50%;
+        left: 50%;
+        animation-duration: 8s;
+      }
+      .dot:nth-child(6) {
+        width: 20px;
+        height: 20px;
+        top: 40%;
+        left: 30%;
+        animation-duration: 11s;
+      }
+      .dot:nth-child(7) {
+        width: 15px;
+        height: 15px;
+        bottom: 10%;
+        left: 60%;
+        animation-duration: 7s;
+      }
+      .dot:nth-child(8) {
+        width: 10px;
+        height: 10px;
+        bottom: 20%;
+        right: 20%;
+        animation-duration: 9s;
+      }
+
+      @keyframes float {
+        0%,
+        100% {
+          transform: translateY(0) translateX(0);
+        }
+        50% {
+          transform: translateY(-15px) translateX(8px);
+        }
+      }
+
+      /* Frame around text */
+      .frame {
+        background: rgba(0, 0, 0, 0.4);
+        padding: 25px 40px;
+        border-radius: 15px;
+        backdrop-filter: blur(8px);
+        box-shadow: 0 0 15px rgba(255, 255, 255, 0.05);
+        z-index: 2;
+        display: inline-block;
+      }
+
+      /* Main text styles */
+      h1 {
+        font-size: 2em;
+        margin-bottom: 10px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        flex-wrap: wrap;
+      }
+      h1 img {
+        height: 40px;
+        width: 40px;
+        object-fit: contain;
+        vertical-align: middle;
+      }
+      p {
+        margin: 5px 0;
+      }
+      .small-text {
+        font-size: 1em;
+        color: #aaa;
+      }
+      .follow-text {
+        font-size: 1.3em;
+        margin-top: 20px;
+        color: #ff7b7b;
+      }
+
+      /* Icons with glow */
+      .icons {
+        margin-top: 10px;
+      }
+      .icons a {
+        color: #fff;
+        font-size: 2em;
+        margin: 0 10px;
+        transition: color 0.3s, text-shadow 0.3s;
+      }
+      .icons a:hover {
+        color: #e1306c;
+        text-shadow: 0 0 10px #e1306c, 0 0 20px #e1306c;
+      }
+      .icons a.tiktok:hover {
+        color: #00f2ea;
+        text-shadow: 0 0 10px #00f2ea, 0 0 20px #00f2ea;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Animated dots -->
+    <div class="dot"></div>
+    <div class="dot"></div>
+    <div class="dot"></div>
+    <div class="dot"></div>
+    <div class="dot"></div>
+    <div class="dot"></div>
+    <div class="dot"></div>
+    <div class="dot"></div>
+
+    <!-- Text content inside a frame -->
+    <div class="frame">
+      <h1>
+        De ce ai scanat codul
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTr57linU9xkNGdKulYaVJ5cMPINfSkd89OIg&s"
+          alt="QR Code"
+        />
+        ?
+      </h1>
+      <p class="small-text">chiar asa de plictisit esti??</p>
+      <p class="follow-text">daca tot esti plictisit da mi un follow -</p>
+      <div class="icons">
+        <a href="https://www.instagram.com/dadu_fy" target="_blank"
+          ><i class="fab fa-instagram"></i
+        ></a>
+        <a href="https://www.tiktok.com/@shrkoez" target="_blank" class="tiktok"
+          ><i class="fab fa-tiktok"></i
+        ></a>
+      </div>
+    </div>
+  </body>
+</html>
